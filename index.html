@@ -201,7 +201,7 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 4px;
+      gap: 2px;
     }
 
     .nav-tab {
@@ -209,9 +209,9 @@
       background: transparent;
       border: 1px solid transparent;
       color: var(--text-secondary);
-      font-size: 0.85rem;
+      font-size: 0.81rem;
       font-weight: 600;
-      padding: 8px 11px;
+      padding: 8px 8px;
       border-radius: var(--radius-sm);
       cursor: pointer;
       transition: var(--transition-smooth);
@@ -253,8 +253,8 @@
     }
 
     .nav-social-icon {
-      width: 36px;
-      height: 36px;
+      width: 34px;
+      height: 34px;
       border-radius: 10px;
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--border-subtle);
@@ -322,13 +322,13 @@
       border-top: 1px solid var(--border-subtle);
     }
 
-    @media (max-width: 1200px) {
+    @media (max-width: 1240px) {
       .nav-socials {
         display: none;
       }
     }
 
-    @media (max-width: 980px) {
+    @media (max-width: 1020px) {
       .nav-links {
         display: none;
       }
@@ -2197,6 +2197,170 @@
       flex-shrink: 0;
     }
 
+
+    /* Logo Fundacji Dom Nadziei w zakładce Partnerzy */
+    .partner-plate-dom-nadziei {
+      background: #FFFFFF;
+      width: 260px;
+      max-width: 100%;
+      padding: 12px 14px;
+    }
+
+    .partner-plate-dom-nadziei img {
+      max-height: 72px;
+      max-width: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Zakładka Głos Ekspertów */
+    .experts-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      width: 100%;
+    }
+
+    .expert-card {
+      width: 100%;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 26px 30px;
+      box-shadow: var(--shadow-card);
+      transition: var(--transition-smooth);
+    }
+
+    .expert-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+    }
+
+    .expert-card.revealed {
+      border-color: rgba(56, 189, 248, 0.42);
+      background: linear-gradient(175deg, #131A28 0%, #0F141F 100%);
+    }
+
+    .expert-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .expert-ask-label {
+      font-family: var(--font-display);
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .expert-topic-badge {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--lab-sky);
+      background: var(--lab-sky-soft);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+    }
+
+    .expert-question-text {
+      font-family: var(--font-display);
+      font-size: clamp(1.03rem, 1.4vw, 1.16rem);
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.5;
+      margin-bottom: 18px;
+    }
+
+    .expert-question-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .expert-card-actions {
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .expert-toggle-btn {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-family: var(--font-display);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .expert-toggle-btn:hover {
+      border-color: var(--lab-sky);
+      background: var(--lab-sky-soft);
+      color: #FFFFFF;
+    }
+
+    .expert-card.revealed .expert-toggle-btn {
+      border-color: rgba(56, 189, 248, 0.45);
+      background: var(--lab-sky-soft);
+      color: var(--lab-sky);
+    }
+
+    .expert-answer-wrap {
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      animation: tabReveal 0.28s ease forwards;
+    }
+
+    .expert-quote {
+      background: rgba(56, 189, 248, 0.06);
+      border-left: 3px solid var(--lab-sky);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 18px 22px;
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      line-height: 1.72;
+    }
+
+    .expert-quote p + p {
+      margin-top: 14px;
+    }
+
+    .expert-attribution {
+      margin-top: 14px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      font-style: italic;
+      line-height: 1.55;
+    }
+
+    @media (max-width: 640px) {
+      .expert-card {
+        padding: 20px 18px;
+      }
+      .expert-card-actions {
+        justify-content: stretch;
+      }
+      .expert-toggle-btn {
+        width: 100%;
+        justify-content: center;
+      }
+    }
   </style>
 </head>
 <body>
@@ -2218,6 +2382,7 @@
         <nav class="nav-links" aria-label="Główna nawigacja">
           <button class="nav-tab active" data-tab="start" onclick="switchTab('start')">Start</button>
           <button class="nav-tab" data-tab="laboratorium" onclick="switchTab('laboratorium')">Fakty i Mity</button>
+          <button class="nav-tab" data-tab="eksperci" onclick="switchTab('eksperci')">Głos Ekspertów</button>
           <button class="nav-tab" data-tab="escaperoom" onclick="switchTab('escaperoom')">Escape Room</button>
           <button class="nav-tab" data-tab="zespol" onclick="switchTab('zespol')">Zespół</button>
           <button class="nav-tab" data-tab="partnerzy" onclick="switchTab('partnerzy')">Partnerzy</button>
@@ -2253,6 +2418,7 @@
     <div class="mobile-drawer" id="mobileDrawer">
       <button class="nav-tab active" data-tab="start" onclick="switchTab('start')"><span>Start</span></button>
       <button class="nav-tab" data-tab="laboratorium" onclick="switchTab('laboratorium')"><span>Fakty i Mity</span></button>
+      <button class="nav-tab" data-tab="eksperci" onclick="switchTab('eksperci')"><span>Głos Ekspertów</span></button>
       <button class="nav-tab" data-tab="escaperoom" onclick="switchTab('escaperoom')"><span>Escape Room</span></button>
       <button class="nav-tab" data-tab="zespol" onclick="switchTab('zespol')"><span>Zespół</span></button>
       <button class="nav-tab" data-tab="partnerzy" onclick="switchTab('partnerzy')"><span>Partnerzy</span></button>
@@ -2553,6 +2719,149 @@
       </div>
     </section>
 
+    <section id="tab-eksperci" class="tab-panel">
+      <div class="section-header">
+        <h2 class="section-title">Głos Ekspertów</h2>
+        <p class="section-subtitle">
+          Rozmawiamy ze specjalistami, którzy na co dzień pracują z młodzieżą i badają mechanizmy uzależnień. Rozwiń wybrane pytanie, aby przeczytać pełną wypowiedź eksperta.
+        </p>
+      </div>
+
+      <div class="experts-list" id="expertsList">
+        <!-- Aby dodać kolejnych ekspertów lub pytania, skopiuj wybrany blok <article class="expert-card"> i zmień data-expert oraz id odpowiedzi -->
+
+        <!-- Pytanie 1 -->
+        <article class="expert-card" data-expert="ks-bogdan-pec">
+          <div class="expert-card-top">
+            <span class="expert-ask-label">Pytamy:</span>
+            <span class="expert-topic-badge">Mechanizm uzależnienia u dzieci i młodzieży</span>
+          </div>
+          <div class="expert-question-text">
+            Jak to działa? Co sprawia, że młody organizm uzależnia się od e-papierosów szybciej lub inaczej niż dorosły? Czy chodzi tylko o nikotynę, czy też o same nawyki i bodźce (np. smaki, dym)?
+          </div>
+          <div class="expert-card-actions">
+            <button type="button" class="expert-toggle-btn" aria-expanded="false" aria-controls="expert-ans-1" onclick="toggleExpertComment('expert-ans-1', this)">
+              <span>Rozwiń komentarz eksperta</span>
+            </button>
+          </div>
+          <div class="expert-answer-wrap" id="expert-ans-1" style="display:none;">
+            <blockquote class="expert-quote">
+              <p>„Młodzież jest szczególnie podatna na uzależnienie od nikotyny, a pierwsze jego objawy mogą pojawić się nawet przed rozpoczęciem regularnego, codziennego korzystania z e-papierosów. Wynika to w dużej mierze ze specyfiki rozwoju mózgu w okresie dorastania. Za zwiększoną podatność na uzależnienia odpowiada m.in. niedojrzałość kory przedczołowej, czyli obszaru mózgu odpowiedzialnego za podejmowanie decyzji, hamowanie impulsów, planowanie i samokontrolę. Obszar ten kształtuje się do około 25. roku życia, co może sprzyjać podejmowaniu ryzykownych działań i zwiększać podatność młodych osób na uzależnienia. Do tego dochodzi zjawisko neuroplastyczności, czyli zdolności mózgu do zmieniania swojej struktury i sposobu funkcjonowania pod wpływem doświadczeń. Nikotyna stymuluje układ nagrody, powodując m.in. zwiększone uwalnianie dopaminy i serotoniny. Jeżeli mózg młodej osoby nauczy się, że sięganie po e-papierosa wiąże się z przyjemnością lub chwilowym uczuciem ulgi, z czasem może utrwalić ten schemat zachowania.</p>
+              <p>Czy więc chodzi tylko o nikotynę? Niestety nie. Mimo że poszczególne substancje psychoaktywne (do których zalicza się również nikotyna) różnią się budową chemiczną, niektóre mechanizmy prowadzące do uzależnienia są do siebie zbliżone.”</p>
+            </blockquote>
+            <p class="expert-attribution">
+              Odpowiedzi udzielił ks. Bogdan Peć MSF – dyrektor Fundacji „Dom Nadziei”, specjalista terapii uzależnień, psychoterapeuta w nurcie psychodynamicznym
+            </p>
+          </div>
+        </article>
+        <!-- Pytanie 2 -->
+        <article class="expert-card" data-expert="ks-bogdan-pec">
+          <div class="expert-card-top">
+            <span class="expert-ask-label">Pytamy:</span>
+            <span class="expert-topic-badge">Mechanizm uzależnienia u dzieci i młodzieży</span>
+          </div>
+          <div class="expert-question-text">
+            Kiedy wiemy, że to uzależnienie a nie jeszcze tylko ciekawość?
+          </div>
+          <div class="expert-card-actions">
+            <button type="button" class="expert-toggle-btn" aria-expanded="false" aria-controls="expert-ans-2" onclick="toggleExpertComment('expert-ans-2', this)">
+              <span>Rozwiń komentarz eksperta</span>
+            </button>
+          </div>
+          <div class="expert-answer-wrap" id="expert-ans-2" style="display:none;">
+            <blockquote class="expert-quote">
+              <p>„W teorii istnieje coś takiego jak koncepcja czterech faz uzależnienia od alkoholu, opracowana przez E.M. Jellinka (1952), która pozwala zobrazować proces rozwoju uzależnienia. Jednak jeżeli chodzi o osoby młode, sprawa nie jest tak prosta. Używanie substancji psychoaktywnych może mieć podłoże rozwojowe i wynikać z potrzeby zaspokojenia ciekawości. Młodzi ludzie są ciekawi świata, chcą go odkrywać i poznawać, co może wiązać się z podejmowaniem zachowań ryzykownych, takich jak sięganie po substancje psychoaktywne. Oczywiście sama motywacja do sięgania po substancje może wynikać z ciekawości, natomiast nie można bagatelizować ryzyka, jakie niesie ze sobą nawet jednorazowe użycie niektórych substancji psychoaktywnych, np. wystąpienia objawów psychotycznych po użyciu marihuany. Żeby rozeznać, czy dana osoba ma problem z używaniem substancji psychoaktywnych, niezwykle ważna jest szczera rozmowa, w której wprost zapytamy o powody sięgania po nie. Czy dana osoba sięga po substancję, bo chce zabić nudę? Czy w ostatnim czasie czuje się gorzej niż zwykle? Jak ważna jest dla niej ta substancja? Jak często po nią sięga? Czy jest w stanie z niej zrezygnować? W przypadku e-papierosów sygnałami ostrzegawczymi mogą być m.in. silna potrzeba sięgnięcia po urządzenie, trudności z ograniczeniem jego używania, rozdrażnienie w przypadku braku dostępu do nikotyny czy kontynuowanie używania pomimo negatywnych konsekwencji. W razie wątpliwości zawsze można udać się do specjalisty psychoterapii uzależnień, który pomoże ocenić skalę problemu i w razie potrzeby pokieruje dalszym leczeniem.”</p>
+            </blockquote>
+            <p class="expert-attribution">
+              Odpowiedzi udzielił ks. Bogdan Peć MSF – dyrektor Fundacji „Dom Nadziei”, specjalista terapii uzależnień, psychoterapeuta w nurcie psychodynamicznym
+            </p>
+          </div>
+        </article>
+        <!-- Pytanie 3 -->
+        <article class="expert-card" data-expert="ks-bogdan-pec">
+          <div class="expert-card-top">
+            <span class="expert-ask-label">Pytamy:</span>
+            <span class="expert-topic-badge">Rola grupy i presji rówieśniczej w sięganiu po e-papierosy</span>
+          </div>
+          <div class="expert-question-text">
+            Jak to działa? Dlaczego w wieku nastoletnim akceptacja grupy bywa silniejsza niż wiedza o szkodliwości e-papierosów? Presja jawna vs ukryta?
+          </div>
+          <div class="expert-card-actions">
+            <button type="button" class="expert-toggle-btn" aria-expanded="false" aria-controls="expert-ans-3" onclick="toggleExpertComment('expert-ans-3', this)">
+              <span>Rozwiń komentarz eksperta</span>
+            </button>
+          </div>
+          <div class="expert-answer-wrap" id="expert-ans-3" style="display:none;">
+            <blockquote class="expert-quote">
+              <p>„Na przestrzeni dziejów u ludzi wykształciła się silna potrzeba przynależności do grupy oraz skłonność do konformizmu. Kiedyś od tego, czy dana osoba była częścią grupy społecznej, często zależało jej przetrwanie. Ludzie są istotami społecznymi, a potrzeby przynależności, uznania czy szacunku są w nas głęboko zakorzenione. Chęć przypodobania się innym ludziom i przynależności do danej grupy jest powszechnym zjawiskiem społecznym, zwłaszcza w okresie dojrzewania, kiedy młoda osoba stopniowo uniezależnia się od rodziców i dąży do samodzielności. Każdy, kto był nastolatkiem, powinien doskonale pamiętać, jak ważni w tym czasie są znajomi. To samo w sobie nie jest problemem. Problem zaczyna się wtedy, gdy członkowie grupy podejmują ryzykowne działania, takie jak korzystanie z e-papierosów, i próbują nakłonić do tego pozostałe osoby. Ludzie często nawiązują znajomości z osobami, z którymi łączą ich podobne zainteresowania, poglądy czy sposób spędzania wolnego czasu. Z czasem w takiej grupie mogą wykształcić się pewne niepisane zasady i oczekiwania wobec jej członków. Co ciekawe, presja rówieśnicza nie zawsze musi być wyrażana wprost. Czasami wystarczy, że wszyscy w grupie korzystają z e-papierosów, aby osoba, która tego nie robi, poczuła potrzebę dostosowania się do reszty. Nikt nie musi jej do tego namawiać. Mówimy tutaj o zjawisku konformizmu normatywnego, czyli dostosowywaniu swojego zachowania do norm panujących w grupie w celu uzyskania jej akceptacji lub uniknięcia odrzucenia, nawet jeżeli wiąże się to z podejmowaniem zachowań ryzykownych. Młoda osoba może doskonale zdawać sobie sprawę ze szkodliwości e-papierosów, a mimo to po nie sięgnąć. Dlaczego? Ponieważ potencjalne konsekwencje zdrowotne są często odległe w czasie, natomiast konsekwencje społeczne, takie jak wyśmianie, brak akceptacji czy odrzucenie przez grupę, mogą pojawić się tu i teraz.”</p>
+            </blockquote>
+            <p class="expert-attribution">
+              Odpowiedzi udzielił ks. Bogdan Peć MSF – dyrektor Fundacji „Dom Nadziei”, specjalista terapii uzależnień, psychoterapeuta w nurcie psychodynamicznym
+            </p>
+          </div>
+        </article>
+        <!-- Pytanie 4 -->
+        <article class="expert-card" data-expert="ks-bogdan-pec">
+          <div class="expert-card-top">
+            <span class="expert-ask-label">Pytamy:</span>
+            <span class="expert-topic-badge">Pomoc w kryzysie</span>
+          </div>
+          <div class="expert-question-text expert-question-lines">
+            <span>1) Jak sobie pomóc, gdy podejrzewamy u siebie uzależnienie i nie możemy sami sobie odmówić sięgnięcia po e-papierosa?</span>
+              <span>2) Kiedy i gdzie prosić o wsparcie?</span>
+              <span>3) A co może zrobić kolega, koleżanka lub rodzic, który widzi problem, ale nie chce wywołać buntu i zamknięcia się na rozmowę?</span>
+          </div>
+          <div class="expert-card-actions">
+            <button type="button" class="expert-toggle-btn" aria-expanded="false" aria-controls="expert-ans-4" onclick="toggleExpertComment('expert-ans-4', this)">
+              <span>Rozwiń komentarz eksperta</span>
+            </button>
+          </div>
+          <div class="expert-answer-wrap" id="expert-ans-4" style="display:none;">
+            <blockquote class="expert-quote">
+              <p>„Jeżeli dostrzegamy u siebie lub u kogoś bliskiego problem z uzależnieniem, jednym z najlepszych pierwszych kroków jest rozmowa z bliską osobą. Gdy szczerze porozmawiamy o tym, co dana osoba przeżywa i z czym się zmaga, jesteśmy w stanie lepiej jej pomóc. W takiej rozmowie bardzo ważne są szczerość, otwartość, nieocenianie i wsparcie. Warto pamiętać, że osoba, która zmaga się z uzależnieniem, często doskonale zdaje sobie sprawę ze szkodliwości swoich działań, dlatego kolejne pouczanie, krytykowanie czy wzbudzanie w niej poczucia winy może przynieść efekt odwrotny do zamierzonego. Wsparcie bliskich jest niezwykle ważne w procesie zdrowienia. Czasami wystarczy zwykła rozmowa z bliską osobą, ale czasami trzeba skorzystać z pomocy specjalisty. Warto zaznaczyć, że nie musimy być pewni, czy jesteśmy uzależnieni, żeby po taką pomoc się zgłosić. W leczeniu uzależnień na początku warto udać się do poradni terapii uzależnień, w której specjalista psychoterapii uzależnień będzie w stanie ocenić skalę problemu i pokierować daną osobę w zakresie dalszego leczenia. W zależności od rodzaju i stopnia zaawansowania problemu można skorzystać z terapii indywidualnej, terapii grupowej, grup wsparcia, takich jak AN czy AA, a także programów wczesnej interwencji i programów terapeutycznych, takich jak „FreD goes net” czy „CANDIS”. W przypadku bardziej zaawansowanych uzależnień od substancji psychoaktywnych warto również rozważyć pobyt w stacjonarnym ośrodku terapii uzależnień, takim jak nasz ośrodek „Dom Nadziei”. Osoba, która chce się u nas leczyć, przyjeżdża zazwyczaj na okres od 9 do 12 miesięcy i w tym czasie przechodzi kompleksową terapię uzależnień pod opieką wykwalifikowanej kadry. Wiele osób na początku sceptycznie podchodzi do leczenia w ośrodkach takich jak nasz, ale osoby, które kończą u nas terapię, pokazują, że ten rok spędzony w naszym Domu może być naprawdę wartościowym okresem w ich życiu. Młodzi ludzie uczą się u nas, jak radzić sobie z uzależnieniem, poznają mechanizmy jego powstawania, uczą się rozpoznawać i wyrażać swoje emocje, budować zdrowe relacje z innymi ludźmi oraz radzić sobie z trudnościami dnia codziennego. Uczestniczą w terapii indywidualnej i grupowej, zajęciach psychoedukacyjnych, warsztatach teatralnych, treningach grupy biegowej i wielu innych aktywnościach. Mają również możliwość kontynuowania nauki, rozwijania swoich zainteresowań i odkrywania nowych pasji. Bardzo ważnym elementem naszej pracy jest również sama społeczność terapeutyczna. Młodzi ludzie wspólnie mieszkają, uczą się, wykonują codzienne obowiązki, spędzają czas wolny, rozwiązują konflikty i wzajemnie się wspierają. To właśnie w tych codziennych, często z pozoru błahych sytuacjach mają możliwość wykorzystania w praktyce tego, czego uczą się podczas terapii. Zależy nam na tym, żeby młody człowiek po ukończeniu terapii potrafił odpowiedzieć sobie zarówno na pytanie, dlaczego sięgał po substancje psychoaktywne, jak i na pytanie, jak chce żyć bez nich.</p>
+              <p>Spis ośrodków terapii uzależnień takich jak nasz oraz poradni terapii uzależnień w Polsce można znaleźć na stronie krajowego centrum przeciwdziałania uzależnieniom – kcpu.pl”</p>
+            </blockquote>
+            <p class="expert-attribution">
+              Odpowiedzi udzielił ks. Bogdan Peć MSF – dyrektor Fundacji „Dom Nadziei”, specjalista terapii uzależnień, psychoterapeuta w nurcie psychodynamicznym
+            </p>
+          </div>
+        </article>
+        <!-- Pytanie 5 -->
+        <article class="expert-card" data-expert="ks-bogdan-pec">
+          <div class="expert-card-top">
+            <span class="expert-ask-label">Pytamy:</span>
+            <span class="expert-topic-badge">Doświadczenie Fundacji Dom Nadziei w pomocy uzależnionej młodzieży</span>
+          </div>
+          <div class="expert-question-text">
+            Jak młodzież mówi o swoich problemach? Czy w rozmowach z młodymi ludźmi jest coś, co Was jako specjalistów szczególnie zaskoczyło? Jaki jest najczęstszy mit na temat e-papierosów, z którym młodzi ludzie przychodzą do Fundacji (np. przekonanie, że 'jednorazówki' nie uzależniają)?
+          </div>
+          <div class="expert-card-actions">
+            <button type="button" class="expert-toggle-btn" aria-expanded="false" aria-controls="expert-ans-5" onclick="toggleExpertComment('expert-ans-5', this)">
+              <span>Rozwiń komentarz eksperta</span>
+            </button>
+          </div>
+          <div class="expert-answer-wrap" id="expert-ans-5" style="display:none;">
+            <blockquote class="expert-quote">
+              <p>„Chociaż statystyki wskazują na spadkowy trend używania niektórych substancji psychoaktywnych wśród polskiej młodzieży, to ośrodki terapii uzależnień dla dzieci i młodzieży często borykają się z brakiem wolnych miejsc. Problem używania substancji psychoaktywnych przez młodzież nadal jest obecny i aktualny. Coraz częściej spotykamy się ze zjawiskiem opisanym przez lekarzy Edwarda J. Khantziana oraz Marka J. Albanese w ramach hipotezy „samoleczenia” za pomocą substancji psychoaktywnych. Hipoteza ta zakłada, że sięganie po substancje psychoaktywne może być próbą złagodzenia własnego cierpienia, smutku, przygnębienia, objawów depresji czy innych zaburzeń psychicznych. Powstaje przez to błędne koło, w którym młoda osoba sięga po substancje psychoaktywne, żeby poczuć się lepiej, a uzyskuje jedynie chwilową ulgę w swoim cierpieniu. Niewątpliwie dużym problemem jest obecnie również dostępność takich substancji. Popularne zamówienia z dostawą do paczkomatów, tzw. wykopki czy świecące „jednorazówki” to tylko niektóre z czynników, które mogą zwiększać ryzyko sięgania po substancje psychoaktywne przez młodzież. Wokół e-papierosów narosło wiele mitów i nieprawdziwych informacji. Niezaprzeczalnym faktem jest, że e-papierosy są szkodliwe. Rubinstein i wsp. (2018) wykryli w moczu nastolatków korzystających wyłącznie z e-papierosów podwyższone stężenia metabolitów aż pięciu toksycznych związków chemicznych. Z kolei przegląd Kaur i wsp. (2025), obejmujący 69 przeglądów systematycznych, wskazuje na związek pomiędzy korzystaniem z e-papierosów a pogorszeniem funkcjonowania układu oddechowego, częstszym występowaniem astmy, podwyższeniem ciśnienia tętniczego, przyspieszeniem akcji serca, zaburzeniami funkcjonowania śródbłonka naczyń krwionośnych, problemami ze zdrowiem psychicznym czy używaniem innych substancji psychoaktywnych. Jednym z najczęściej przytaczanych argumentów mających świadczyć o nieszkodliwości e-papierosów jest to, że są one mniej szkodliwe od tradycyjnych papierosów. Faktycznie, badania wskazują, że całkowite zastąpienie tradycyjnych papierosów e-papierosami może być mniej szkodliwym wyborem, ale nie oznacza to, że e-papierosy są nieszkodliwe. E-papierosy, w tym popularne „jednorazówki”, czy woreczki nikotynowe to stosunkowo nowe produkty, które nie zostały jeszcze przebadane w takim stopniu jak tradycyjne papierosy. Nadal nie dysponujemy wystarczającą liczbą badań, które pozwoliłyby nam w pełni ocenić długoterminowe konsekwencje zdrowotne ich używania. Aby poznać skutki regularnego korzystania z e-papierosów przez 20–30 lat, potrzebujemy odpowiednio długiego okresu obserwacji. Osoby, które obecnie korzystają z e-papierosów, należą do pierwszych pokoleń, na podstawie których lekarze i naukowcy będą mogli odpowiedzieć na pytanie nie o to, czy e-papierosy są szkodliwe, ale o to, jak poważne szkody może wyrządzić wieloletnie korzystanie z nich i które z tych szkód mogą okazać się nieodwracalne.”</p>
+            </blockquote>
+            <p class="expert-attribution">
+              Odpowiedzi udzielił ks. Bogdan Peć MSF – dyrektor Fundacji „Dom Nadziei”, specjalista terapii uzależnień, psychoterapeuta w nurcie psychodynamicznym
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="section-closing-cta">
+        <p class="closing-cta-caption">
+          Jesteś specjalistą lub reprezentujesz instytucję i chcesz dołączyć z komentarzem eksperckim do kampanii?
+        </p>
+        <button class="btn btn-primary" onclick="goToContactWithSubject('Współpraca / Patronat')">
+          <span>Skontaktuj się z nami →</span>
+        </button>
+      </div>
+    </section>
+
     <section id="tab-escaperoom" class="tab-panel">
       <div class="section-header">
         <h2 class="section-title">Interaktywny Escape Room EVALI</h2>
@@ -2809,6 +3118,13 @@
 
         <div class="partners-tier-label">Partnerzy i sponsorzy projektu</div>
         <div class="partners-logo-row" id="partnersGrid">
+          <div class="partner-logo-item">
+            <div class="partner-clean-plate partner-plate-dom-nadziei">
+              <img src="data:image/webp;base64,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" alt="Logo Fundacji Dom Nadziei" />
+            </div>
+            <span class="logo-caption-minimal">Fundacja Dom Nadziei</span>
+          </div>
+
           <div class="partner-logo-item">
             <div class="partner-clean-plate partner-plate-basiliana">
               <img src="data:image/webp;base64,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" alt="Logo Basiliana Italian Cuisine — Gliwice" />
@@ -3182,6 +3498,7 @@ Obserwuj nasz profil, żeby nie przegapić kolejnych materiałów! 👇</div>
           <div class="footer-links">
             <button class="footer-nav-btn" onclick="switchTab('start')">Start</button>
             <button class="footer-nav-btn" onclick="switchTab('laboratorium')">Fakty i Mity</button>
+            <button class="footer-nav-btn" onclick="switchTab('eksperci')">Głos Ekspertów</button>
             <button class="footer-nav-btn" onclick="switchTab('escaperoom')">Escape Room</button>
             <button class="footer-nav-btn" onclick="switchTab('zespol')">Zespół</button>
             <button class="footer-nav-btn" onclick="switchTab('partnerzy')">Partnerzy</button>
@@ -3342,6 +3659,26 @@ Obserwuj nasz profil, żeby nie przegapić kolejnych materiałów! 👇</div>
         factEl.style.display = 'none';
         cardEl.classList.remove('revealed');
         btn.innerHTML = '<span>Sprawdź fakt naukowy 🔬</span>';
+      }
+    }
+
+    function toggleExpertComment(answerId, btn) {
+      const answerEl = document.getElementById(answerId);
+      const cardEl = btn.closest('.expert-card');
+      if (!answerEl || !cardEl) return;
+
+      const isHidden = answerEl.style.display === 'none';
+
+      if (isHidden) {
+        answerEl.style.display = 'block';
+        cardEl.classList.add('revealed');
+        btn.setAttribute('aria-expanded', 'true');
+        btn.innerHTML = '<span>Zwiń komentarz eksperta ▲</span>';
+      } else {
+        answerEl.style.display = 'none';
+        cardEl.classList.remove('revealed');
+        btn.setAttribute('aria-expanded', 'false');
+        btn.innerHTML = '<span>Rozwiń komentarz eksperta</span>';
       }
     }
 
